@@ -1,0 +1,16 @@
+Match_ID,Date,Team1,Team2,Winner,Player_of_Match,Top_Scorer,Top_Score
+1,2026-04-01,MI,CSK,CSK,Ruturaj Gaikwad,Ruturaj Gaikwad,78
+2,2026-04-02,RCB,KKR,RCB,Virat Kohli,Virat Kohli,85
+3,2026-04-03,GT,RR,RR,Jos Buttler,Jos Buttler,92
+4,2026-04-04,MI,RCB,MI,Rohit Sharma,Rohit Sharma,70
+5,2026-04-05,CSK,KKR,CSK,Shivam Dube,Shivam Dube,65
+6,2026-04-06,RR,MI,MI,Suryakumar Yadav,Suryakumar Yadav,88
+7,2026-04-07,GT,RCB,GT,Shubman Gill,Shubman Gill,95
+8,2026-04-08,KKR,RR,KKR,Andre Russell,Andre Russell,73
+9,2026-04-09,CSK,GT,GT,Rashid Khan,Shubman Gill,80
+10,2026-04-10,RCB,MI,RCB,Faf du Plessis,Faf du Plessis,76
+11,2026-04-11,RR,CSK,CSK,Ravindra Jadeja,Ruturaj Gaikwad,69
+12,2026-04-12,KKR,GT,GT,Hardik Pandya,Shubman Gill,82
+13,2026-04-13,MI,RR,RR,Yashasvi Jaiswal,Yashasvi Jaiswal,101
+14,2026-04-14,CSK,RCB,RCB,Glenn Maxwell,Virat Kohli,90
+15,2026-04-15,GT,MI,MI,Suryakumar Yadav,Suryakumar Yadav,77
